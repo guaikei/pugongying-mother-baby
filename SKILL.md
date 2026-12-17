@@ -2,8 +2,8 @@
 name: pugongying-mother-baby
 display_name: 蒲公英母婴行业榜单
 display_name_en: PGY Mother Baby Industry Boards
-description: "小红薯蒲公英内容广场只读技能：按 8 大榜单拉取热门商业笔记快照，支持行业、场域、内容类型、题材、报价与粉丝区间筛选，服务母婴行业榜单相关选题与投放灵感。触发词：母婴行业、母婴榜单、母婴投放、母婴种草、蒲公英、内容广场、pugongying、pgy。不是小红薯全站关键词搜索，不登录不发布不编造数据。需在 www.guaikei.com 开通 GUAIKEI_API_TOKEN（第三方付费服务，按量 / 包月，包月单次最多 10 条）。抖音、快手不要用本技能。"
-description_zh: "只读拉取蒲公英内容广场 8 榜商业笔记快照，以母婴行业为入口聚合合作榜与产品种草榜，看品牌投放题材；需 GUAIKEI_API_TOKEN，可用 --dry-run 免 Key 先验参。"
+description: "小红书蒲公英内容广场只读技能：按 8 大榜单拉取热门商业笔记快照，支持行业、场域、内容类型、题材、报价与粉丝区间筛选，服务母婴行业榜单相关选题与投放灵感。触发词：母婴行业、母婴榜单、母婴投放、母婴种草、蒲公英、内容广场、pugongying、pgy。不是小红书全站关键词搜索，不登录不发布不编造数据。需在 www.guaikei.com 开通 GUAIKEI_API_TOKEN（第三方付费服务，按量 / 包月，包月单次最多 10 条）。抖音、快手不要用本技能。"
+description_zh: "只读拉取小红书蒲公英内容广场 8 榜商业笔记快照，以母婴行业为入口聚合合作榜与产品种草榜，看品牌投放题材；需 GUAIKEI_API_TOKEN，可用 --dry-run 免 Key 先验参。"
 description_en: "Read-only Pugongying Content Square (8 boards) for PGY Mother Baby Industry Boards: commercial-note snapshots for topic and placement research. Needs GUAIKEI_API_TOKEN; --dry-run works without a key."
 examples_zh:
   - "产品种草里美妆个护最近什么笔记在跑？"
